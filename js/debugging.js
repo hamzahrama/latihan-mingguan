@@ -1,8 +1,5 @@
-/* ===================================================
-   SOAL 8 — DEBUGGING TIPE DATA
-   =================================================== */
 
-
+   //SOAL 8 — DEBUGGING TIPE DATA
 let stokBarang = "50";
 let barangTerjual = 12;
 

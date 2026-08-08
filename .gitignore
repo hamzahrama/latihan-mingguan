@@ -1,12 +1,12 @@
-# Node Modules
+# Folder tempat simpan library/paket dari npm ukurannya besar, jadi tak perlu diupload ke GitHub
 node_modules/
 
-# Environment Variables
+# File rahasia berisi password/API key wajib disembunyikan agar aman
 .env
 
-# System Files
+# File bawaan sistem operasi komputer (Mac dan Windows) yang tak ada hubungannya dengan kode
 .DS_Store
 Thumbs.db
 
-# Log Files
+# File catatan error/log otomatis dari program (biar repositori tidak penuh)
 *.log
